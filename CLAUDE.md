@@ -42,7 +42,10 @@ the upstream fork but were removed), and no `Search` page (library 11 removed
 ## Dependency cooldown
 
 `min-release-age=8` in `.npmrc` and `minimumReleaseAge` in
-`.github/renovate.json` must stay equal. npm enforces the cooldown on indirect
+`.github/renovate.json` must stay equal, including the npm rule there:
+`config:best-practices` sets 3 days for npm in a package rule that overrides the
+top-level value, and Renovate then writes versions that npm rejects with
+ETARGET, so it skips the whole group. npm enforces the cooldown on indirect
 dependencies, which Renovate cannot. A package younger than that needs
 `npm install <pkg>@<version> --min-release-age-exclude=<pkg>` (npm 11.20), not
 `--min-release-age=0`, which also admits young indirect dependencies. Lock file

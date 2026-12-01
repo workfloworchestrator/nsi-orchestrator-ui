@@ -12,6 +12,12 @@
     },
     "packageRules": [
         {
+            "description": "config:best-practices sets 3 days for npm and overrides the top level; npm enforces the .npmrc age, so Renovate must not propose younger versions",
+            "matchDatasources": ["npm"],
+            "matchUpdateTypes": ["major", "minor", "patch"],
+            "minimumReleaseAge": "8 days"
+        },
+        {
             "matchUpdateTypes": ["lockFileMaintenance"],
             "prPriority": 10,
             "minimumReleaseAge": null
