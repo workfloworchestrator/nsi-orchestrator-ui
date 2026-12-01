@@ -28,6 +28,25 @@
             "automerge": true
         },
         {
+            "description": "Majors outside the ranges orchestrator-ui-components and EUI accept; bumped by hand with the library, see CLAUDE.md",
+            "matchManagers": ["npm"],
+            "matchPackageNames": [
+                "@elastic/eui",
+                "@emotion/css",
+                "@emotion/react",
+                "@types/react",
+                "@types/react-dom",
+                "next",
+                "next-intl",
+                "next-query-params",
+                "react",
+                "react-dom",
+                "use-query-params"
+            ],
+            "matchUpdateTypes": ["major"],
+            "enabled": false
+        },
+        {
             "description": "One Node version for the image and CI; a new major is a deliberate upgrade",
             "matchPackageNames": ["node"],
             "groupName": "Node.js",

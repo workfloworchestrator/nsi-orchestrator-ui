@@ -69,6 +69,13 @@ If npm still refuses after bumping them together, delete `package-lock.json`
 and reinstall — the old lock pins the solver. `tests/peer-dependencies.test.ts`
 catches a second copy of a context provider such as `next-intl`.
 
+Renovate does not propose majors of these, nor of `react`, `react-dom`, the
+React types, `@emotion/*`, `next-query-params` and `use-query-params`
+(`packageRules` in `.github/renovate.json`): the library or EUI accepts only
+the current major. Bump them by hand with the library; the rule stays, as the
+next major is outside the range again. Renovate cannot read the library's
+ranges, so add a package to the rule when a library release starts pinning it.
+
 `overrides` forces `next-query-params` onto the app's `next`; its peer range
 stops at 15. Drop it once a release accepts 16.
 
