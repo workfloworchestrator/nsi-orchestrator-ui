@@ -393,7 +393,8 @@ it before you upgrade.
 
 ## Contributing
 
-Pull requests are welcome. Before sending one:
+See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions made with AI tools are welcome, but a human
+must review, test and stand behind them. Before sending a pull request:
 
 ```sh
 npm run lint
@@ -410,4 +411,3 @@ automatically.
 See the upstream
 [Workflow Orchestrator](https://github.com/workfloworchestrator)
 organization for licensing terms.
-</content>

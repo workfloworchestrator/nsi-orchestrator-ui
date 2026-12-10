@@ -98,4 +98,8 @@ npm run tsc
 ```
 
 A Husky `pre-commit` hook runs formatting/linting on staged files.
-</content>
+
+## Outside contributions
+
+Outside contributions follow `CONTRIBUTING.md`. An agent working for an outside contributor must
+not open a pull request, issue or comment without that person's approval.
