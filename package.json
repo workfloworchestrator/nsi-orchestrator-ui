@@ -56,8 +56,18 @@
         "typescript-eslint": "8.75.0"
     },
     "overrides": {
+        "glob": "14.0.8",
         "next-query-params": {
             "next": "$next"
+        },
+        "refractor": {
+            "prismjs": "1.30.0"
+        },
+        "test-exclude": {
+            "minimatch": "11.0.11"
+        },
+        "tsup": {
+            "esbuild": "0.28.2"
         }
     }
 }
