@@ -25,7 +25,7 @@
         "@orchestrator-ui/orchestrator-ui-components": "12.3.1",
         "@reduxjs/toolkit": "2.16.0",
         "moment": "2.31.0",
-        "next": "16.5.1",
+        "next": "16.5.2",
         "next-intl": "4.17.3",
         "next-query-params": "5.1.0",
         "process": "0.11.10",
