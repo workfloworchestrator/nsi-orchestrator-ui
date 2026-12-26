@@ -64,7 +64,7 @@
             "prismjs": "1.30.0"
         },
         "test-exclude": {
-            "minimatch": "11.0.13"
+            "minimatch": "11.0.18"
         },
         "tsup": {
             "esbuild": "0.28.2"
