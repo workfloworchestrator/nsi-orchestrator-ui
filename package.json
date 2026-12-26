@@ -56,7 +56,7 @@
         "typescript-eslint": "8.76.0"
     },
     "overrides": {
-        "glob": "14.0.9",
+        "glob": "15.0.8",
         "next-query-params": {
             "next": "$next"
         },
