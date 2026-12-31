@@ -23,7 +23,7 @@
         "@emotion/css": "11.13.5",
         "@emotion/react": "11.14.0",
         "@orchestrator-ui/orchestrator-ui-components": "12.3.1",
-        "@reduxjs/toolkit": "2.16.0",
+        "@reduxjs/toolkit": "2.17.0",
         "moment": "2.31.0",
         "next": "16.5.3",
         "next-intl": "4.17.4",
